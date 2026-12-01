@@ -1,4 +1,4 @@
-FROM ghcr.io/hassio-addons/base:12.2.4@sha256:edc3374383377636ce969be3f42d3413d811435c06fafe188b0b8c33b05f3c13
+FROM ghcr.io/hassio-addons/base:21.1.1@sha256:862209aff748649e600fc995449849739edc9777e28ffd0b24cf37bc4f39e9fd
 
 LABEL org.opencontainers.image.title="VoltWise" \
       org.opencontainers.image.description="Dynamic-tariff battery and EV optimiser" \
